@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-[#f8f8f5] text-[#121212] font-sans antialiased;
+  }
+}
+
+@layer components {
+  /* Blueprint / Grid paper pattern */
+  .bg-grid-pattern {
+    background-size: 28px 28px;
+    background-image:
+      linear-gradient(to right, rgba(18, 18, 18, 0.05) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(18, 18, 18, 0.05) 1px, transparent 1px);
+  }
+
+  .card {
+    @apply border-2 border-black bg-white p-5 sm:p-6 shadow-brutal transition-all;
+  }
+
+  .card-hover {
+    @apply border-2 border-black bg-white p-5 sm:p-6 shadow-brutal transition-all hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-brutal-lg;
+  }
+
+  .input {
+    @apply block w-full border-2 border-black bg-white px-3.5 py-2.5 text-sm font-medium text-black outline-none transition-all placeholder:text-neutral-400 focus:bg-[#fafffe] focus:border-black focus:shadow-brutal-cyan focus:ring-0;
+  }
+
+  .button-primary {
+    @apply inline-flex items-center justify-center gap-2 border-2 border-black bg-[#00f0ff] px-4 py-2.5 text-sm font-bold uppercase tracking-wider text-black shadow-brutal transition-all hover:-translate-x-0.5 hover:-translate-y-0.5 hover:bg-[#00d5e3] hover:shadow-brutal-lg active:translate-x-0.5 active:translate-y-0.5 active:shadow-brutal-sm disabled:cursor-not-allowed disabled:opacity-50 disabled:hover:translate-x-0 disabled:hover:translate-y-0 disabled:hover:shadow-brutal;
+  }
+
+  .button-secondary {
+    @apply inline-flex items-center justify-center gap-2 border-2 border-black bg-white px-4 py-2.5 text-sm font-bold uppercase tracking-wider text-black shadow-brutal transition-all hover:-translate-x-0.5 hover:-translate-y-0.5 hover:bg-neutral-50 hover:shadow-brutal-lg active:translate-x-0.5 active:translate-y-0.5 active:shadow-brutal-sm disabled:cursor-not-allowed disabled:opacity-50 disabled:hover:translate-x-0 disabled:hover:translate-y-0 disabled:hover:shadow-brutal;
+  }
+
+  .button-danger {
+    @apply inline-flex items-center justify-center gap-2 border-2 border-black bg-white px-3 py-2 text-sm font-bold uppercase tracking-wider text-[#ff3b30] shadow-brutal transition-all hover:-translate-x-0.5 hover:-translate-y-0.5 hover:bg-[#ff3b30] hover:text-white hover:shadow-brutal-lg active:translate-x-0.5 active:translate-y-0.5 active:shadow-brutal-sm disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .button-dark {
+    @apply inline-flex items-center justify-center gap-2 border-2 border-black bg-[#121212] px-4 py-2.5 text-sm font-bold uppercase tracking-wider text-white shadow-brutal transition-all hover:-translate-x-0.5 hover:-translate-y-0.5 hover:bg-neutral-800 hover:shadow-brutal-cyan active:translate-x-0.5 active:translate-y-0.5 active:shadow-brutal-sm;
+  }
+
+  .icon-button {
+    @apply inline-flex items-center justify-center border-2 border-black bg-white px-2.5 py-1 text-sm font-bold text-black shadow-brutal-sm transition-all hover:-translate-x-0.5 hover:-translate-y-0.5 hover:bg-[#00f0ff] hover:shadow-brutal active:translate-x-0.5 active:translate-y-0.5 active:shadow-none disabled:cursor-not-allowed disabled:opacity-30 disabled:hover:translate-x-0 disabled:hover:translate-y-0;
+  }
+
+  .section-title {
+    @apply font-sans text-xl font-bold uppercase tracking-tight text-black flex items-center gap-2;
+  }
+
+  .status {
+    @apply inline-flex items-center gap-1.5 border-2 border-black px-2.5 py-0.5 text-xs font-mono font-bold uppercase shadow-brutal-sm;
+  }
+
+  .status-on {
+    @apply bg-[#00d66c] text-black;
+  }
+
+  .status-off {
+    @apply bg-neutral-200 text-neutral-700;
+  }
+
+  .status-cyan {
+    @apply bg-[#00f0ff] text-black;
+  }
+
+  .status-yellow {
+    @apply bg-[#ffe600] text-black;
+  }
+}
